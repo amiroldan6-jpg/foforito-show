@@ -278,17 +278,11 @@ footer {
         gap: 18px;
     }
 
-    .tarjeta-servicio img,
-    .foto-galeria img {
-        height: 220px;
-    }
-}
-/* AJUSTE DE IMÁGENES DE LA GALERÍA */
+   /* IMÁGENES DE LA GALERÍA */
 #galeria .foto-galeria img {
-    width: 100% !important;
-    height: 195px !important;
-    object-fit: cover !important;
-    object-position: center !important;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
     display: block;
-    background: white;
 }
