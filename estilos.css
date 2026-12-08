@@ -1,10 +1,14 @@
+
+/* CONFIGURACIÓN GENERAL */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     font-family: Arial, sans-serif;
@@ -13,6 +17,7 @@ body {
     line-height: 1.6;
 }
 
+/* ENCABEZADO */
 header {
     background: linear-gradient(135deg, #54228a, #a43bbd);
     color: white;
@@ -22,7 +27,7 @@ header {
 
 .logo {
     display: block;
-    width:  min(950px, 90%);
+    width: min(950px, 90%);
     max-height: 260px;
     height: auto;
     object-fit: contain;
@@ -30,9 +35,18 @@ header {
     margin: 0 auto 15px;
 }
 
-header h1 { font-size: 42px; letter-spacing: 3px; font-weight: 900; }
-header p { font-size: 18px; margin-top: 10px; }
+header h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+    font-weight: 900;
+}
 
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* MENÚ DE NAVEGACIÓN */
 nav {
     background: white;
     padding: 16px;
@@ -53,21 +67,53 @@ nav a {
     font-weight: bold;
     transition: .3s;
 }
-nav a:hover { color: #ed8b32; }
 
-section { padding: 65px 22px; text-align: center; }
-section h2 { color: #682a91; font-size: 32px; margin-bottom: 18px; }
-section p { max-width: 750px; margin: 10px auto; font-size: 17px; }
+nav a:hover {
+    color: #ed8b32;
+}
+
+/* SECCIONES */
+section {
+    padding: 65px 22px;
+    text-align: center;
+}
+
+section h2 {
+    color: #682a91;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+section p {
+    max-width: 750px;
+    margin: 10px auto;
+    font-size: 17px;
+}
 
 #inicio {
     background: linear-gradient(135deg, #fff0d9, #f8e5ff);
     padding: 100px 22px;
 }
-#inicio h2 { font-size: 40px; }
-#nosotros { background: white; }
-#servicios { background: #f5eaff; padding: 45px 20px; }
-#galeria { background: #f5f0ff; padding: 45px 20px; }
 
+#inicio h2 {
+    font-size: 40px;
+}
+
+#nosotros {
+    background: white;
+}
+
+#servicios {
+    background: #f5eaff;
+    padding: 45px 20px;
+}
+
+#galeria {
+    background: #f5f0ff;
+    padding: 45px 20px;
+}
+
+/* CONTENEDORES */
 .contenedor-servicios,
 .contenedor-galeria {
     display: grid;
@@ -77,6 +123,7 @@ section p { max-width: 750px; margin: 10px auto; font-size: 17px; }
     margin: 35px auto;
 }
 
+/* TARJETAS */
 .tarjeta-servicio,
 .foto-galeria {
     background: white;
@@ -86,84 +133,53 @@ section p { max-width: 750px; margin: 10px auto; font-size: 17px; }
     text-align: center;
 }
 
-.tarjeta-servicio { padding-bottom: 18px; transition: transform .3s; }
-.tarjeta-servicio:hover { transform: translateY(-5px); }
+.tarjeta-servicio {
+    padding-bottom: 18px;
+    transition: transform .3s;
+}
 
-.tarjeta-servicio img,
-.foto-galeria img {
+.tarjeta-servicio:hover {
+    transform: translateY(-5px);
+}
+
+/* IMÁGENES DE SERVICIOS */
+.tarjeta-servicio img {
     display: block;
     width: 100%;
     height: 195px;
     object-fit: cover;
 }
 
-.foto-galeria img {
-    object-position: center top;
-}
-
-.foto-galeria img.publicidad-payasa {
-    object-fit: contain;
-    background-color: white;
-}
-
-.tarjeta-servicio img,
+/* IMÁGENES DE LA GALERÍA */
 .foto-galeria img {
     display: block;
     width: 100%;
     height: 195px;
-    object-fit: cover;
-}
-
-.foto-galeria img {
-    object-position: center top;
-}
-
-.foto-galeria img.publicidad-payasa {
     object-fit: contain;
+    object-position: center;
     background-color: white;
 }
 
-.tarjeta-servicio img,
-.foto-galeria img {
-    display: block;
-    width: 100%;
-    height: 195px;
-    object-fit: cover;
-}
-
-.foto-galeria img {
-    object-position: center top;
-}
-
+/* IMAGEN ESPECIAL DE PAYASA */
 .foto-galeria img.publicidad-payasa {
     object-fit: contain;
+    object-position: center;
     background-color: white;
 }
 
-.tarjeta-servicio img,
-.foto-galeria img {
-    display: block;
-    width: 100%;
-    height: 195px;
-    object-fit: cover;
-}
-
-.foto-galeria img {
-    object-position: center top;
-}
-
-.foto-galeria img.publicidad-payasa {
-    object-fit: contain;
-    background-color: white;
-}
-
+/* TÍTULOS DE LAS TARJETAS */
 .tarjeta-servicio h3,
 .foto-galeria h3 {
     color: #682a91;
     margin: 14px 10px 7px;
 }
-.tarjeta-servicio p { padding: 0 12px; font-size: 15px; }
 
+.tarjeta-servicio p {
+    padding: 0 12px;
+    font-size: 15px;
+}
+
+/* BOTONES DE WHATSAPP */
 a[href^="https://wa.me"],
 #inicio > a {
     display: inline-block;
@@ -176,15 +192,24 @@ a[href^="https://wa.me"],
     margin: 15px 0;
     transition: .3s;
 }
-a[href^="https://wa.me"]:hover,
-#inicio > a:hover { background: #106b40; transform: translateY(-2px); }
 
+a[href^="https://wa.me"]:hover,
+#inicio > a:hover {
+    background: #106b40;
+    transform: translateY(-2px);
+}
+
+/* CONTACTO */
 #contacto {
     background: linear-gradient(135deg, #54228a, #a43bbd);
     color: white;
 }
-#contacto h2 { color: white; }
 
+#contacto h2 {
+    color: white;
+}
+
+/* PIE DE PÁGINA */
 footer {
     background: #29243b;
     color: white;
@@ -192,33 +217,69 @@ footer {
     padding: 24px;
 }
 
+/* TABLET */
 @media (max-width: 800px) {
     .contenedor-servicios,
-    .contenedor-galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    header h1 { font-size: 34px; }
-    #inicio h2 { font-size: 32px; }
+    .contenedor-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    #inicio h2 {
+        font-size: 32px;
+    }
 }
 
+/* CELULARES */
 @media (max-width: 500px) {
-    header { padding: 25px 14px 32px; }
-    header h1 { font-size: 28px; }
-    header p { font-size: 15px; }
-    nav { gap: 12px 18px; padding: 13px 8px; }
-    nav a { font-size: 14px; }
-    section { padding: 45px 15px; }
-    section h2 { font-size: 26px; }
-    #inicio { padding: 70px 15px; }
-    #inicio h2 { font-size: 29px; }
+    header {
+        padding: 25px 14px 32px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    nav {
+        gap: 12px 18px;
+        padding: 13px 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    #inicio {
+        padding: 70px 15px;
+    }
+
+    #inicio h2 {
+        font-size: 29px;
+    }
+
     .contenedor-servicios,
-    .contenedor-galeria { grid-template-columns: 1fr; gap: 18px; }
+    .contenedor-galeria {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
     .tarjeta-servicio img,
-    .foto-galeria img { height: 220px; }
-}
-/* PUBLICIDAD DE PAYASA */
-.foto-galeria img.publicidad-payasa {
-    width: 100%;
-    height: 300px;
-    object-fit: contain;
-    object-position: center;
-    background-color: white;
+    .foto-galeria img {
+        height: 220px;
+    }
 }
