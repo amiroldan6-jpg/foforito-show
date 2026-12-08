@@ -283,12 +283,12 @@ footer {
         height: 220px;
     }
 }
-/* CORRECCIÓN FORZADA DE IMÁGENES */
-#galeria .contenedor-galeria .foto-galeria img {
+/* AJUSTE DE IMÁGENES DE LA GALERÍA */
+#galeria .foto-galeria img {
     width: 100% !important;
-    height: 220px !important;
-    object-fit: contain !important;
+    height: 195px !important;
+    object-fit: cover !important;
     object-position: center !important;
-    background: white !important;
-    display: block !important;
+    display: block;
+    background: white;
 }
