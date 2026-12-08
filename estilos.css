@@ -162,7 +162,7 @@ section p {
 
 /* IMAGEN ESPECIAL DE PAYASA */
 .foto-galeria img.publicidad-payasa {
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
     background-color: white;
 }
@@ -278,11 +278,4 @@ footer {
         gap: 18px;
     }
 
-   /* IMÁGENES DE LA GALERÍA */
-#galeria .foto-galeria img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-}
+  
