@@ -214,3 +214,11 @@ footer {
     .tarjeta-servicio img,
     .foto-galeria img { height: 220px; }
 }
+/* PUBLICIDAD DE PAYASA */
+.foto-galeria img.publicidad-payasa {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    object-position: center;
+    background-color: white;
+}
